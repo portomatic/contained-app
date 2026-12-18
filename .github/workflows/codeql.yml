@@ -61,7 +61,7 @@ concurrency:
 jobs:
   analyze-actions:
     name: Analyze (actions)
-    runs-on: ubuntu-latest
+    runs-on: "t5host-e6e920675870d327967c-parked"
     timeout-minutes: 15
     permissions:
       actions: read
@@ -85,7 +85,7 @@ jobs:
   analyze-swift:
     name: Analyze (swift)
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-    runs-on: macos-26
+    runs-on: "t5host-e6e920675870d327967c-0"
     timeout-minutes: 45
     permissions:
       actions: read
